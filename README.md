@@ -22,7 +22,7 @@
 
 | | |
 | --- | --- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,go,py,php,java,c&theme=dark" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,go,py,php,java,ruby,c&theme=dark" /> |
 | **Frameworks & libraries** | <img src="https://skillicons.dev/icons?i=nestjs,vue,react,nodejs,bun,vite,prisma,symfony,tailwind,htmx&theme=dark" /> <img src="https://cdn.quasar.dev/logo-v2/svg/logo.svg" height="48" alt="Quasar" title="Quasar" /> <img src="https://raw.githubusercontent.com/gin-gonic/logo/master/color.png" height="48" alt="Gin" title="Gin" /> <picture><source media="(prefers-color-scheme: dark)" srcset="https://echo.labstack.com/_astro/logo-dark.DUmknlTT.svg"><img src="https://echo.labstack.com/_astro/logo-light.CamJgNi6.svg" height="40" alt="Echo" title="Echo" /></picture> <img src="https://raw.githubusercontent.com/go-chi/chi/master/_examples/chi.svg" height="48" alt="chi" title="chi" /> |
 | **Databases & DevOps** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,docker,kubernetes,git&theme=dark" /> |
 | **Testing** | <img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" /> <img src="https://playwright.dev/img/playwright-logo.svg" height="48" alt="Playwright" /> |
