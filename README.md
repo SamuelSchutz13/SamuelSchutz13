@@ -52,5 +52,5 @@
 # 📊 GitHub stats
   <p align="center">
     <img width="38%" src="https://github-stats-extended.vercel.app/api?username=SamuelSchutz13&theme=transparent&count_private=true&hide_border=true&line_height=20&title_color=fff&icon_color=79ff97&text_color=9f9f9f" alt="GitHub stats" />
-    <img width="28%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelSchutz13&layout=compact&theme=transparent&count_private=true&hide_border=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f" alt="Top languages" />
+    <img width="28%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SamuelSchutz13&layout=compact&theme=transparent&count_private=true&hide_border=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f" alt="Top languages" />
   </p>
